@@ -5,17 +5,17 @@
 * Öznur ÖZTÜRK 201511045	
 * Mert KIZILDAĞ 201411032
 ## Table of Contents:
-*	Vision Statement 
-*	Feature List
-*	Domain Analysis
-*	UI Sketches
-*	Key Use Cases
-*	Sign*up
-*	Home page
-*	DATA OF USE OF SOCIAL MEDIA
-*	NUMBER OF TREE
-*	PERCENTAGE OF TREE
-*	Architecture
+* [Vision Statement](https://www.google.com "Google's Homepage")
+* [Feature List](https://www.google.com "Google's Homepage")
+* [Domain Analysis](https://www.google.com "Google's Homepage")
+* [UI Sketches](https://www.google.com "Google's Homepage")
+* [Key Use Cases](https://www.google.com "Google's Homepage")
+* [Sign-up](https://www.google.com "Google's Homepage")
+* [Home page](https://www.google.com "Google's Homepage")
+* [DATA OF USE OF SOCIAL MEDIA](https://www.google.com "Google's Homepage")
+* [NUMBER OF TREE](https://www.google.com "Google's Homepage")
+* [PERCENTAGE OF TREE](https://www.google.com "Google's Homepage")
+* [Architecture](https://www.google.com "Google's Homepage")
 
 # Vision Statement:
 In our daily lives, we have lots of work to do by focusing. And there are also many reasons to improve our focus. One of the most practical reasons is in dealing with  social media.
@@ -67,7 +67,7 @@ Sign-up: (Before logging in)
 •	User clicks on the button
 •	The percantage of the tree that we are feeding will be shown on the screen.
 
-#Architecture:
+# Architecture:
 We are developing an app for android. The IDE we will use is Visual Studio Code an the tool is NPM. 
 
 # Backend : 
