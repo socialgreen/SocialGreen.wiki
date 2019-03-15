@@ -24,15 +24,15 @@ We are inspired by an application that has been created in America named “Fore
 It seems possible that we can reduce people's use of social media and contribute to an increase in contact with nature. 
 
 # Feature List:
--The core faeature of our Project is to present a tree to the nature while reducing the use of social media. We’ll be writing algorithms to:
-•	Display the percentage of the tree 
-•	Display the number of tree
--We’ll be implementing a screen in which the user can see their data of using social media, the percentage of the tree, number of tree, and settings.
--After the tree is completed, we will be increasing the number of tree, the user will start to feed another tree to be grown up again.
--The user will receive a message which will be a warning message saying “Your tree has started to decrease.”
--(optional) The user can see the weekly data of using instagram, twitter, facebook.
--(optional) The user can add another application s/he uses most of the time.
--(optional) The user can close the notification (warning message.)
+  The core faeature of our Project is to present a tree to the nature while reducing the use of social media. We’ll be writing algorithms to:
+* Display the percentage of the tree 
+* Display the number of tree
+* We’ll be implementing a screen in which the user can see their data of using social media, the percentage of the tree, number of tree, and settings.
+* After the tree is completed, we will be increasing the number of tree, the user will start to feed another tree to be grown up again.
+* The user will receive a message which will be a warning message saying “Your tree has started to decrease.”
+* (optional) The user can see the weekly data of using instagram, twitter, facebook.
+* (optional) The user can add another application s/he uses most of the time.
+* (optional) The user can close the notification (warning message.)
 # Domain Analysis:
 Our app will be relevant within the people that are addicted to social media but also are nature lovers :) . 
 Within the app, the user’s relevant info will be the percentage of the tree by not using the social media a lot, the data about the use of social media meaning that they can see the use of the social media with a graphic weekly. If the user starts using the social media again, the percantage will decrease according to the time they spend on social media. Another thing is that they can see the number of tree that they have made real :). 
@@ -62,15 +62,15 @@ Sign-up: (Before logging in)
 5.	 (optional)Data of use of social media(instagram, twitter, facebook)
 
 # DATA OF USE OF SOCIAL MEDIA 
-•	User clicks on the button
-•	The data of use of social media meaningly, Instagram, facebook, and twitter data will be shown on the screen.
+* User clicks on the button
+* The data of use of social media meaningly, Instagram, facebook, and twitter data will be shown on the screen.
 # NUMBER OF TREE 
-•	User clicks on the button
-•	The number of tree that achieved to 100% will increase the number of tree.
+* User clicks on the button
+* The number of tree that achieved to 100% will increase the number of tree.
 
 # PERCENTAGE OF TREE
-•	User clicks on the button
-•	The percantage of the tree that we are feeding will be shown on the screen.
+* User clicks on the button
+* The percantage of the tree that we are feeding will be shown on the screen.
 
 # Architecture:
 We are developing an app for android. The IDE we will use is Visual Studio Code an the tool is NPM. 
