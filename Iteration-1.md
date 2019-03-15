@@ -5,17 +5,17 @@
 * Öznur ÖZTÜRK 201511045	
 * Mert KIZILDAĞ 201411032
 ## Table of Contents:
-* [Vision Statement](https://www.google.com "Google's Homepage")
-* [Feature List](https://www.google.com "Google's Homepage")
-* [Domain Analysis](https://www.google.com "Google's Homepage")
-* [UI Sketches](https://www.google.com "Google's Homepage")
-* [Key Use Cases](https://www.google.com "Google's Homepage")
+* [Vision Statement](https://github.com/socialgreen/SocialGreen/wiki/Iteration-1#vision-statement)
+* [Feature List](https://github.com/socialgreen/SocialGreen/wiki/Iteration-1/_edit#feature-list)
+* [Domain Analysis](https://github.com/socialgreen/SocialGreen/wiki/Iteration-1/_edit#domain-analysis)
+* [UI Sketches](https://github.com/socialgreen/SocialGreen/wiki/Iteration-1/_edit#ui-sketches)
+* [Key Use Cases](https://github.com/socialgreen/SocialGreen/wiki/Iteration-1/_edit#key-use-cases)
   * Sign-up
   * Home page
   * DATA OF USE OF SOCIAL MEDIA
   * NUMBER OF TREE
   * PERCENTAGE OF TREE
-* [Architecture](https://www.google.com "Google's Homepage")
+* [Architecture](https://github.com/socialgreen/SocialGreen/wiki/Iteration-1/_edit#architecture)
 
 # Vision Statement:
 In our daily lives, we have lots of work to do by focusing. And there are also many reasons to improve our focus. One of the most practical reasons is in dealing with  social media.
