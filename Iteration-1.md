@@ -76,10 +76,10 @@ Sign-up: (Before logging in)
 We are developing an app for android. The IDE we will use is Visual Studio Code an the tool is NPM. 
 
 # Backend : 
-- javascript and jsx 
+* Javascript and Jsx 
 # Front-end:
--React
+* React
 # Database: 
--SQLite
+* SQLite
 
 
