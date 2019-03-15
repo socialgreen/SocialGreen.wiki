@@ -10,11 +10,11 @@
 * [Domain Analysis](https://www.google.com "Google's Homepage")
 * [UI Sketches](https://www.google.com "Google's Homepage")
 * [Key Use Cases](https://www.google.com "Google's Homepage")
-* [Sign-up](https://www.google.com "Google's Homepage")
-* [Home page](https://www.google.com "Google's Homepage")
-* [DATA OF USE OF SOCIAL MEDIA](https://www.google.com "Google's Homepage")
-* [NUMBER OF TREE](https://www.google.com "Google's Homepage")
-* [PERCENTAGE OF TREE](https://www.google.com "Google's Homepage")
+  * Sign-up
+  * Home page
+  * DATA OF USE OF SOCIAL MEDIA
+  * NUMBER OF TREE
+  * PERCENTAGE OF TREE
 * [Architecture](https://www.google.com "Google's Homepage")
 
 # Vision Statement:
