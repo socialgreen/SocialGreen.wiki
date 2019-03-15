@@ -47,9 +47,9 @@ This project is the variation of an existing application called Forest. The diff
 
 ![UI Sketch](https://user-images.githubusercontent.com/48414530/54428905-0b97a280-4730-11e9-9a83-b5f44552a358.png)
 
-# Use Case
+# Use Case Diagram
 
-![usecasedıagram](https://user-images.githubusercontent.com/48414530/54441402-bd919780-474d-11e9-8f0b-b76fb42c2508.png)
+![usecasedıagram](https://user-images.githubusercontent.com/48414530/54461507-cbf7a780-477d-11e9-8e0d-9e03f81001a3.png)
 
 # Key Use Cases
 
