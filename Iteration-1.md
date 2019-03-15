@@ -47,6 +47,9 @@ This project is the variation of an existing application called Forest. The diff
 ![UI Sketch](https://user-images.githubusercontent.com/48414530/54428905-0b97a280-4730-11e9-9a83-b5f44552a358.png)
 
 # Key Use Cases:
+
+![usecasedıagram](https://user-images.githubusercontent.com/48414530/54429002-60d3b400-4730-11e9-8d26-7657075417ae.png)
+
 Sign-up: (Before logging in)
 1.	User enters the user name
 2.	Enters the e-mail
