@@ -9,6 +9,7 @@
 * [Feature List](https://github.com/socialgreen/SocialGreen/wiki/Iteration-1/_edit#feature-list)
 * [Domain Analysis](https://github.com/socialgreen/SocialGreen/wiki/Iteration-1/_edit#domain-analysis)
 * [UI Sketches](https://github.com/socialgreen/SocialGreen/wiki/Iteration-1/_edit#ui-sketches)
+
 * [Key Use Cases](https://github.com/socialgreen/SocialGreen/wiki/Iteration-1/_edit#key-use-cases)
   * Sign-up
   * Home page
@@ -43,6 +44,7 @@ This project is the variation of an existing application called Forest. The diff
 
 # UI Sketches:
 
+![UI Sketch](https://user-images.githubusercontent.com/48414530/54428905-0b97a280-4730-11e9-9a83-b5f44552a358.png)
 
 # Key Use Cases:
 Sign-up: (Before logging in)
