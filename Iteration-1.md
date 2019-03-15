@@ -13,9 +13,9 @@
 * [Key Use Cases](https://github.com/socialgreen/SocialGreen/wiki/Iteration-1/_edit#key-use-cases)
   * Sign-up
   * Home page
-  * DATA OF USE OF SOCIAL MEDIA
-  * NUMBER OF TREE
-  * PERCENTAGE OF TREE
+  * Data of use of social media
+  * Number of trees
+  * Percentage of tree
 * [Architecture](https://github.com/socialgreen/SocialGreen/wiki/Iteration-1/_edit#architecture)
 
 # Vision Statement:
@@ -59,27 +59,27 @@ Sign-up: (Before logging in)
 2.	Menu(Username, Settings, Logout)
 3.	Percentage
 4.	Number of tree
-5.	 (optional)Data of use of social media(instagram, twitter, facebook)
+5.      Data of use of social media(instagram, twitter, facebook)-Optional
 
-# DATA OF USE OF SOCIAL MEDIA 
+# Data of use of social media 
 * User clicks on the button
 * The data of use of social media meaningly, Instagram, facebook, and twitter data will be shown on the screen.
-# NUMBER OF TREE 
+# Number of trees 
 * User clicks on the button
 * The number of tree that achieved to 100% will increase the number of tree.
 
-# PERCENTAGE OF TREE
+# Percentage of tree
 * User clicks on the button
 * The percantage of the tree that we are feeding will be shown on the screen.
 
-# Architecture:
+# Architecture
 We are developing an app for android. The IDE we will use is Visual Studio Code an the tool is NPM. 
 
-# Backend : 
+# Backend 
 * Javascript and Jsx 
-# Front-end:
+# Front-end
 * React
-# Database: 
+# Database 
 * SQLite
 
 
