@@ -6,7 +6,7 @@
 
 # Table of Contents
 * [Vision Statement](https://github.com/socialgreen/SocialGreen/wiki/Iteration-2:Design#vision-statement)
-* [Feature List](https://github.com/socialgreen/SocialGreen/wiki/Iteration-1/_edit#feature-list)
+* [Feature List](https://github.com/socialgreen/SocialGreen/wiki/Iteration-2:Design#feature-list)
 * [Domain Analysis](https://github.com/socialgreen/SocialGreen/wiki/Iteration-1/_edit#domain-analysis)
 * [UML Class Diagram](https://github.com/socialgreen/SocialGreen/wiki/Iteration-2:Design#uml-class-diagram)
 * [UI Sketches](https://github.com/socialgreen/SocialGreen/wiki/Iteration-1/_edit#ui-sketches)
