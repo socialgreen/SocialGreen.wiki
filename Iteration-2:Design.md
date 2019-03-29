@@ -5,7 +5,7 @@
 * Mert KIZILDAĞ 201411032
 
 # Table of Contents
-* [Vision Statement](https://github.com/socialgreen/SocialGreen/wiki/Iteration-1#vision-statement)
+* [Vision Statement](https://github.com/socialgreen/SocialGreen/wiki/Iteration-2:Design#vision-statement)
 * [Feature List](https://github.com/socialgreen/SocialGreen/wiki/Iteration-1/_edit#feature-list)
 * [Domain Analysis](https://github.com/socialgreen/SocialGreen/wiki/Iteration-1/_edit#domain-analysis)
 * [UML Class Diagram](https://github.com/socialgreen/SocialGreen/wiki/Iteration-2:Design#uml-class-diagram)
