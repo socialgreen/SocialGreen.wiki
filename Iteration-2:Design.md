@@ -63,4 +63,4 @@
 # Database
     * SQLite
 # Frameworks
-    * SQLiteDatabase package for Android Studio  şşşokoşlk
+    * SQLiteDatabase package for Android Studio  
