@@ -37,7 +37,6 @@
 # UI Sketches
 
 ![image](https://user-images.githubusercontent.com/33146580/55236664-83da8980-5241-11e9-86f5-593840b1444b.png)
-
 ![UI Sketch](https://user-images.githubusercontent.com/48414530/54428905-0b97a280-4730-11e9-9a83-b5f44552a358.png)
 
 # Key Use Cases
