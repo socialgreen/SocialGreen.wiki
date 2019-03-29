@@ -34,6 +34,8 @@
   Our app will be relevant within the people that are addicted to social media but also are nature lovers :) . Within the app, the user’s relevant info will be the percentage of the tree by not using the social media a lot, the data about the use of social media meaning that they can see the use of the social media with a graphic weekly. If the user starts using the social media again, the percantage will decrease according to the time they spend on social media. Another thing is that they can see the number of tree that they have made real :). After the tree is completed, another tree will occur and the user starts to feed the new tree. Let's suppose that we attempt to use social media. Then, there will be a warning message about losing the tree in our app. If the user follows the rules, then decreasing will stop and our app will work normally. We will use react front-end framework for this applicaiton. And for back-end we are going to use javascript and visual studio code as an editor. The tools we will be using are NPM. We downloaded these tools from the terminal. Finally, the database we will be using is SQLite. This project is the variation of an existing application called Forest. The difference is that users don't need to open the application, but instead it will be open in the background. If users open their phones, the application will decrease the percentage of the tree.
 # UML Class Diagram
 
+![image](https://user-images.githubusercontent.com/38920014/55239919-bf2c8680-5248-11e9-82f6-2eb6e3d84c43.png)
+
 # UI Sketches
 
 ![image](https://user-images.githubusercontent.com/33146580/55236664-83da8980-5241-11e9-86f5-593840b1444b.png)
