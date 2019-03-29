@@ -39,7 +39,7 @@
 ![UI Sketch](https://user-images.githubusercontent.com/48414530/54428905-0b97a280-4730-11e9-9a83-b5f44552a358.png)
 
 # Key Use Cases
-* Record
+#* Record
   * User registers to the application
   * User creater a new profile
   * User can develop its profile
