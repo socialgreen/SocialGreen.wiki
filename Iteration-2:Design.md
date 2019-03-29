@@ -36,6 +36,8 @@
 
 # UI Sketches
 
+![UI Sketch](https://user-images.githubusercontent.com/48414530/54428905-0b97a280-4730-11e9-9a83-b5f44552a358.png)
+
 # Key Use Cases
 
 # Architecture
