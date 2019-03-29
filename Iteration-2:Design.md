@@ -10,7 +10,7 @@
 * [Domain Analysis](https://github.com/socialgreen/SocialGreen/wiki/Iteration-1/_edit#domain-analysis)
 * [UML Class Diagram](https://github.com/socialgreen/SocialGreen/wiki/Iteration-2:Design#uml-class-diagram)
 * [UI Sketches](https://github.com/socialgreen/SocialGreen/wiki/Iteration-1/_edit#ui-sketches)
-* [Key Use Cases]()
+* [Key Use Cases](https://github.com/socialgreen/SocialGreen/wiki/Iteration-2:Design#key-use-cases)
 * [Architecture]()
 
 # Vision Statement
