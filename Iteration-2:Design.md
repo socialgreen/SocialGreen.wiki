@@ -45,5 +45,7 @@
   * User can develop its profile
   * User can edit or delete information
 # Architecture
-
+  * The tool we are going to be using is Daewon sync. Thus, the application will run at background.
+  * We will benefit from the open source ability of Android studio and will get the data of Data usage in our androids and convert the data to percantage based on mb.
+  * We will store the user data using SQLite database supported by Android Studio. We will avoid the loss of data by storing these data.
   
