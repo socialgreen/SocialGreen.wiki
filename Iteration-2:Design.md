@@ -8,9 +8,24 @@
 * [Vision Statement](https://github.com/socialgreen/SocialGreen/wiki/Iteration-1#vision-statement)
 * [Feature List](https://github.com/socialgreen/SocialGreen/wiki/Iteration-1/_edit#feature-list)
 * [Domain Analysis](https://github.com/socialgreen/SocialGreen/wiki/Iteration-1/_edit#domain-analysis)
+* [UML Class Diagram]()
 * [UI Sketches](https://github.com/socialgreen/SocialGreen/wiki/Iteration-1/_edit#ui-sketches)
+* [Key Use Cases]()
+* [Architecture]()
 
 # Vision Statement
   In our daily lives, we have lots of work to do by focusing. And there are also many reasons to improve our focus. One of the most practical reasons is in dealing with social media. We are inspired by an application that has been created in America named “Forest”. The name of this application in Turkey is “SocialGreen”. It seems possible that we can reduce people's use of social media and contribute to an increase in contact with nature.
 
 # Feature List
+
+# Domain Analysis
+
+# UML Class Diagram
+
+# UI Sketches
+
+# Key Use Cases
+
+# Architecture
+
+  
