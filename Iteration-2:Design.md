@@ -20,15 +20,15 @@
 * Registration System
   * In registration system you have to fill some necessary informations to use this program, such as name, surname and email. 
 * Login Page
-  * The page that will open after the user has registered to the system. Here, the user will login with their email and password.
+  * This is the page that will be opened after the user signs up. The user logs in by entering the e-mail address and the password.
 * Application Home Screen
-  * The user's growing tree, usage percentages and the number of trees can be reached by buttons and the upper left corner will have the settings button.
+  * There will be some buttons. One shows the percentage, the other one shows number of tree, and the other one at the top shows the settings.
 * Usage percentages Page
-  * This page will display the percentages of instagram, facebook, twitter or another application.
+  * This page will Show the use of data of social media.
 * Settings Page
-  * There will be a tab and logout button where the user can view his / her profile and set the notifications.
+  * There is a button that will Show the profile of the user. The user can handle the notifications by using this settings. And also the user can logout using this button.
 * All Account Page
-  * The admin page where all users log in and their passwords are kept.
+  * This page will be managed by the admin. It will Show the e-mail and the password.
 
 # Domain Analysis
   Our app will be relevant within the people that are addicted to social media but also are nature lovers :) . Within the app, the user’s relevant info will be the percentage of the tree by not using the social media a lot, the data about the use of social media meaning that they can see the use of the social media with a graphic weekly. If the user starts using the social media again, the percantage will decrease according to the time they spend on social media. Another thing is that they can see the number of tree that they have made real :). After the tree is completed, another tree will occur and the user starts to feed the new tree. Let's suppose that we attempt to use social media. Then, there will be a warning message about losing the tree in our app. If the user follows the rules, then decreasing will stop and our app will work normally. We will use react front-end framework for this applicaiton. And for back-end we are going to use javascript and visual studio code as an editor. The tools we will be using are NPM. We downloaded these tools from the terminal. Finally, the database we will be using is SQLite. This project is the variation of an existing application called Forest. The difference is that users don't need to open the application, but instead it will be open in the background. If users open their phones, the application will decrease the percentage of the tree.
