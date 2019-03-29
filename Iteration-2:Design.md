@@ -18,17 +18,17 @@
 
 # Feature List
 * Registration System
-  ** In registration system you have to fill some necessary informations to use this program, such as name, surname and email. 
+  * In registration system you have to fill some necessary informations to use this program, such as name, surname and email. 
 * Login Page
-  ** The page that will open after the user has registered to the system. Here, the user will login with their email and password.
+  * The page that will open after the user has registered to the system. Here, the user will login with their email and password.
 * Application Home Screen
-  ** The user's growing tree, usage percentages and the number of trees can be reached by buttons and the upper left corner will have the settings button.
+  * The user's growing tree, usage percentages and the number of trees can be reached by buttons and the upper left corner will have the settings button.
 * Usage percentages Page
- **  This page will display the percentages of instagram, facebook, twitter or another application.
+  * This page will display the percentages of instagram, facebook, twitter or another application.
 * Settings Page
-  ** There will be a tab and logout button where the user can view his / her profile and set the notifications.
+  * There will be a tab and logout button where the user can view his / her profile and set the notifications.
 * All Account Page
-  ** The admin page where all users log in and their passwords are kept.
+  * The admin page where all users log in and their passwords are kept.
 
 # Domain Analysis
 
