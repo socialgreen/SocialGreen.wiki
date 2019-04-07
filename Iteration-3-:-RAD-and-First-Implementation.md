@@ -66,4 +66,4 @@ We have only one role in the system. That's why we can have a single scenario. T
 # Dynamic model
 
 # User interface
-PROGRAMDAN SSLER
+
