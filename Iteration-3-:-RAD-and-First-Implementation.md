@@ -1,5 +1,5 @@
 ## 1.Introduction
-# Purpose of the system :  
+# Purpose of the system 
  * The aim of this project is to reduce the use of social media with an application and contribute to the nature.
  * Create a program that can be used by combining different objects.
  * Effective use of program memory.
