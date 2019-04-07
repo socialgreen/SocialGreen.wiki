@@ -56,7 +56,9 @@ To install our application on these platforms, we need to accept the Google Deve
 # Scenarios
 We have only one role in the system. That's why we can have a single scenario. The user will register to the system, log in and the operation of our application will be started.
 # Use case model
-İLK İTERASYONDAKINI KOY USE CASE DIAGRAM
+
+![image](https://user-images.githubusercontent.com/48414530/55688526-374e2700-5982-11e9-8d24-6d39fda7f05b.png)
+
 # Object model
 CLASS DIAGRAMIMIZ KONULUCAK
 #Dynamic model
