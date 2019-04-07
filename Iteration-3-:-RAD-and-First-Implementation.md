@@ -20,4 +20,4 @@
 # References
                       ?
 # Overview
-  Kısaca bu projemizde insanların telefon kullanımını en aza indirmeyi ve arka planda büyüyen sanal ağacımız ile kullanıcıyı bu programa alıştırmayı hedefliyoruz.  Programımız sayesinde kullanıcıların radyasyon almalarını engelleyeceğiz ve projemizi büyütebilirsek doğaya da faydalı olacağız.
+  In short, we aim to minimize the use of people in this project and to familiarize the user with this virtual tree growing in the background. Thanks to our program, we will prevent users from receiving radiation and if we can expand our project, we will also benefit nature.
