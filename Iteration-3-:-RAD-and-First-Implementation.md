@@ -69,5 +69,7 @@ We have only one role in the system. That's why we can have a single scenario. T
 
 # User interface
 
+![image](https://user-images.githubusercontent.com/48414530/55688702-2dc5be80-5984-11e9-9fd5-75690ac0c042.png)
+
 # Glossary
 Java : Programming Language
