@@ -24,37 +24,37 @@
 ## 2.Current System
 ## 3.Proposed System
 # Overview
-Projemizde java programlama dilini kullanacağız.Android uygulaması geliştirdiğimiz için  android studio kullanıyoruz. Server olarak Parse kullanarak ücretsiz bir şekilde web bağlantılı uygulamamızın verilerini kayıt edebileceğiz.
+We will use java programming language in our project. Using Parse as a server, we will be able to record the data of our web-connected application in a free way.
 # Functional requirements
-Kullanıcı öncelikle sisteme kayıt olmalıdır.
-Kullanıcıların hesaplarına erişebilmek için giriş yapmaları gerekir.
-Kullanıcı ana sayfada ağacına ve kullanım yüzdelerine erişebileceği butonları görmektedir.
-Kullanıcı Android den çekeceğimiz sosyal medya verilerini günlük ve haftalık olarak görebilecektir.
-Kullanıcı profilini "Profil" özelliğinden görebilir.
-Kulanıcı ayarlar kısmından bildirim ayarlaması yapabilecektir.
+The user must first register to the system.
+Users must log in to access their accounts.
+The user sees the buttons on the main page where he can access the tree and the percentages of use.
+The user will be able to view social media data from Android on a daily and weekly basis.
+The user can see the profile from the "Profile" feature.
+User will be able to set notification from settings.
 # Non functional requirements
 * Usability
-Sistemimizin önemli özellikleri şuan test edebilecek düzeyde değil. Ancak hedefimiz verileri en güncel şekilde sürekli yenileyip doğru bir veri ortaya çıkarmaktır.
+The important features of our system are not currently capable of testing. However, our goal is to continuously update the data in the most up-to-date manner and to produce accurate data.
 * Reliability
-Sistemimizi tamamen bitirene kadar sistemimizin bu özelliğini test etmeyi erteledik.
+We have postponed testing this feature of our system until our system is completely finished.
 * Performance
-Programımızın performansı şuan için normal. Verileri henüz çekemediğimiz için hız konusunda yorum yapamıyoruz.
+The performance of our program is normal for now. We are unable to comment on the speed as we cannot pull the data yet.
 * Supportability
-Android tabanlı tüm cihazlarda çalışması gerekmektedir.
+It should work on all Android-based devices.
 * Implementation
-Uygulama java üzerinde olacaktır.
-Server ve database Parse olacaktır.
+The application will be on java.
+The server and database will be Parse.
 # Interface
-Sayfalarımızı tasarlamak için hazır şablonlardan faydalanıyoruz.
+We use ready-made templates to design our pages
 # Packaging
-Kullandığımız paketler android studio 3.3.2 
+Packages we use android studio 3.3.2
 JDK SE 11.0.2
 Legal
-
-Uygulamamızı bu platformlara yüklemek için Google Geliştirici Dağıtım Sözleşmesini kabul etmemiz gerekiyor. Aynı zamanda sosyal medya uygulamalarından API almamız gerekmektedir.
+To install our application on these platforms, we need to accept the Google Developer Distribution Agreement. We also need to get API from social media applications.
 # System models
+
 # Scenarios
-Sistemde tek bir rolümüz vardır. Bu yüzden de olabilir tek bir seneryomuz olacaktır. User sisteme kayıt olacak , giriş yapacak ve uygulamamızın işleyişi başlamış olacaktır.
+We have only one role in the system. That's why we can have a single scenario. The user will register to the system, log in and the operation of our application will be started.
 # Use case model
 İLK İTERASYONDAKINI KOY USE CASE DIAGRAM
 # Object model
