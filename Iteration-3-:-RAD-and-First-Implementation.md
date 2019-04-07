@@ -18,7 +18,7 @@
 # Definitions, acronyms, and abbreviations
                         ?
 # References
-                      ?
+* [Reference 1](http://ecomputernotes.com/software-engineering/project-planning)
 # Overview
   In short, we aim to minimize the use of people in this project and to familiarize the user with this virtual tree growing in the background. Thanks to our program, we will prevent users from receiving radiation and if we can expand our project, we will also benefit nature.
 ## 2.Current System
