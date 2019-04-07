@@ -58,20 +58,15 @@ To install our application on these platforms, we need to accept the Google Deve
 # Scenarios
 We have only one role in the system. That's why we can have a single scenario. The user will register to the system, log in and the operation of our application will be started.
 # Use case model
-
 ![image](https://user-images.githubusercontent.com/48414530/55688526-374e2700-5982-11e9-8d24-6d39fda7f05b.png)
-![image](https://user-images.githubusercontent.com/48414530/55688710-551c8b80-5984-11e9-8b5d-cb8be541eefe.png)
-![image](https://user-images.githubusercontent.com/48414530/55688712-5cdc3000-5984-11e9-91b4-e1bac762dc1a.png)
-
 # Object model
-
 ![image](https://user-images.githubusercontent.com/48414530/55688560-88f6b180-5982-11e9-86bd-014a379709b7.png)
-
 # Dynamic model
-
 # User interface
 
 ![image](https://user-images.githubusercontent.com/48414530/55688702-2dc5be80-5984-11e9-9fd5-75690ac0c042.png)
+![image](https://user-images.githubusercontent.com/48414530/55688710-551c8b80-5984-11e9-8b5d-cb8be541eefe.png)
+![image](https://user-images.githubusercontent.com/48414530/55688712-5cdc3000-5984-11e9-91b4-e1bac762dc1a.png)
 
 # Glossary
 Java : Programming Language
