@@ -60,6 +60,8 @@ We have only one role in the system. That's why we can have a single scenario. T
 # Use case model
 
 ![image](https://user-images.githubusercontent.com/48414530/55688526-374e2700-5982-11e9-8d24-6d39fda7f05b.png)
+![image](https://user-images.githubusercontent.com/48414530/55688710-551c8b80-5984-11e9-8b5d-cb8be541eefe.png)
+![image](https://user-images.githubusercontent.com/48414530/55688712-5cdc3000-5984-11e9-91b4-e1bac762dc1a.png)
 
 # Object model
 
