@@ -15,12 +15,10 @@
   * Success Criteria 
   * Reduce phone usage
 
-# Definitions, acronyms, and abbreviations
-                        ?
 # References
 * [Project Task](http://ecomputernotes.com/software-engineering/project-planning)
 * [Project Management](https://elearning.unito.it/scuolacle/pluginfile.php/24287/mod_resource/content/1/BOTS-SPMP.pdf)
-* 
+
 # Overview
   In short, we aim to minimize the use of people in this project and to familiarize the user with this virtual tree growing in the background. Thanks to our program, we will prevent users from receiving radiation and if we can expand our project, we will also benefit nature.
 ## 2.Current System
