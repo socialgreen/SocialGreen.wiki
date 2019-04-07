@@ -60,7 +60,10 @@ We have only one role in the system. That's why we can have a single scenario. T
 ![image](https://user-images.githubusercontent.com/48414530/55688526-374e2700-5982-11e9-8d24-6d39fda7f05b.png)
 
 # Object model
-CLASS DIAGRAMIMIZ KONULUCAK
-#Dynamic model
-User interface
+
+![image](https://user-images.githubusercontent.com/48414530/55688560-88f6b180-5982-11e9-86bd-014a379709b7.png)
+
+# Dynamic model
+
+# User interface
 PROGRAMDAN SSLER
