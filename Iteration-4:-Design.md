@@ -17,3 +17,18 @@
 
 # Overview
 In short, we aim to minimize the use of people in this project and to familiarize the user with this virtual tree growing in the background. Thanks to our program, we will prevent users from receiving radiation and if we can expand our project, we will also benefit nature.
+
+## 2.Current software architecture
+## 3.Proposed software architecture
+# Overview
+# Subsystem decomposition
+# Hardware/software mapping
+# Persistent data management
+# Access control and security
+# Global software control
+# Boundary conditions
+
+## 4.Subsystem services
+# Glossary
+* Java : Programming Language
+
