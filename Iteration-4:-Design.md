@@ -1,6 +1,6 @@
 ## 1.Introduction
 # Purpose of the system
-* The main goal of this system is to protect users from the harmful effects of the phone.
+* The main goal of this system is to protect users from the harmful effects of the phone
 * Reduce people's social media usage
 * To use our time effectively and healthy
 * Reduce the number of social media addicts
@@ -9,7 +9,7 @@
 # Design goals
 * We aim to use an effective memory
 * We are planning to do this without reducing the memory of the device we are using
-* We aim to calculate the display time in the background in this way, the system will change the size of the original tree.
+* We aim to calculate the display time in the background in this way, the system will change the size of the original tree
 # Definitions, acronyms, and abbreviations
         
 # References
