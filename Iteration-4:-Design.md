@@ -21,7 +21,7 @@ In short, we aim to minimize the use of people in this project and to familiariz
 # 2.Current software architecture
  ## Event-Driven Architecture 
 
-Event-oriented architecture (EDA) is a software architecture that encourages the production, detection, and response to and response to significant changes in a system's state (known as events). This is accomplished through the design and implementation of applications and systems that transmit events between partially connected software components and services.
+Event-oriented architecture (EDA) is a software architecture that encourages the production, detection, and response to and response to significant changes in a system's state (known as events). This is accomplished through the design and implementation of applications and systems that transmit events between partially connected software components and services.In the programming technique that uses this architecture, the functions that listen to the events are written. When the expected event number is detected, the sub-function for that event is called. Execution of a function against the expected event is called event capture or capture only. No action is taken if an unexpected event code arrives.
 
 # 3.Proposed software architecture
 ## Overview
