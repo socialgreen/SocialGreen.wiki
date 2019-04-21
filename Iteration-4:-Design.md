@@ -1,21 +1,21 @@
-## 1.Introduction
-# Purpose of the system
+# 1.Introduction
+## Purpose of the system
 * The main goal of this system is to protect users from the harmful effects of the phone
 * Reduce people's social media usage
 * To use our time effectively and healthy
 * Reduce the number of social media addicts
 * Reduce system cost
 
-# Design goals
+## Design goals
 * We aim to use an effective memory
 * We are planning to do this without reducing the memory of the device we are using
 * We aim to calculate the display time in the background in this way, the system will change the size of the original tree
-# Definitions, acronyms, and abbreviations
+## Definitions, acronyms, and abbreviations
         
-# References
+## References
 * https://www.projectmanagementdocs.com/template/project-documents/system-design-document/#axzz5lXT1Dwyw
 
-# Overview
+## Overview
 In short, we aim to minimize the use of people in this project and to familiarize the user with this virtual tree growing in the background. Thanks to our program, we will prevent users from receiving radiation and if we can expand our project, we will also benefit nature.
 
 # 2.Current software architecture
@@ -23,16 +23,16 @@ In short, we aim to minimize the use of people in this project and to familiariz
 
 Event-oriented architecture (EDA) is a software architecture that encourages the production, detection, and response to and response to significant changes in a system's state (known as events). This is accomplished through the design and implementation of applications and systems that transmit events between partially connected software components and services.
 
-## 3.Proposed software architecture
-# Overview
-# Subsystem decomposition
-# Hardware/software mapping
-# Persistent data management
-# Access control and security
-# Global software control
-# Boundary conditions
+# 3.Proposed software architecture
+## Overview
+## Subsystem decomposition
+## Hardware/software mapping
+## Persistent data management
+## Access control and security
+## Global software control
+## Boundary conditions
 
-## 4.Subsystem services
+# 4.Subsystem services
 # Glossary
 * Java : Programming Language
 
