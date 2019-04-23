@@ -11,6 +11,10 @@
 * We are planning to do this without reducing the memory of the device we are using
 * We aim to calculate the display time in the background in this way, the system will change the size of the original tree
 ## Definitions, acronyms, and abbreviations
+* Register Page : On this page we save users to the system.
+* Log-in Page: User login to the system.
+* Home-Page: All our images and percentages are on this page
+* Settings Page : Application settings can be changed on this page.
         
 ## References
 * https://www.projectmanagementdocs.com/template/project-documents/system-design-document/#axzz5lXT1Dwyw
