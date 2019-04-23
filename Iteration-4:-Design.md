@@ -34,6 +34,7 @@ Our application is useful for environment and social media addicts. The desired 
 
 To implement the main design of our project, we use Java as the programming language. We use the Android Studio Platform to improve our project. The user will use Social Green on a mobile device.
 ## Persistent data management
+The system uses SQLite.SQLite helps us to get rid of TCP / IP connection processes in other databases by creating a local database in our project.
 ## Access control and security
 ## Global software control
 ## Boundary conditions
