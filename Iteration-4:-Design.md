@@ -40,7 +40,9 @@ The system uses SQLite.SQLite helps us to get rid of TCP / IP connection process
 
 
 ## Access control and security
+The system maintains security by distinct usernames and passwords that defined by users and keeping their informations in the database.
 ## Global software control
+
 ## Boundary conditions
 
 # 4.Subsystem services
