@@ -25,7 +25,10 @@ Event-oriented architecture (EDA) is a software architecture that encourages the
 
 # 3.Proposed software architecture
 ## Overview
+Our application is useful for environment and social media addicts. The desired applications are selected according to the person's usage. The less user uses the applications he / she chooses, the more wood wins
 ## Subsystem decomposition
+
+
 ## Hardware/software mapping
 ## Persistent data management
 ## Access control and security
