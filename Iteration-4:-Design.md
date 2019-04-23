@@ -25,7 +25,7 @@ For example, the user does not contact the direct database. There is an occasion
 
 
 # 3.Proposed software architecture
-J2EE = Java's multi-layered application development standard. A large number of machines, servers, and the environment of the environment for a compatible work environment. It consists mostly of three layers.
+* J2EE = Java's multi-layered application development standard. A large number of machines, servers, and the environment of the environment for a compatible work environment. It consists mostly of three layers.
 
 ## Overview
 Our application is useful for environment and social media addicts. The desired applications are selected according to the person's usage. The less user uses the applications he / she chooses, the more wood wins.
