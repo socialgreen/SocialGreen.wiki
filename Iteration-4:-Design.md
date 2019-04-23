@@ -43,8 +43,11 @@ The system uses SQLite.SQLite helps us to get rid of TCP / IP connection process
 The system maintains security by distinct usernames and passwords that defined by users and keeping their informations in the database.
 ## Global software control
 
-## Boundary conditions
 
+![WhatsApp Image 2019-04-23 at 22 18 40](https://user-images.githubusercontent.com/33146580/56609460-d70fe400-6615-11e9-821b-eefe6ff037ea.jpeg)
+
+## Boundary conditions
+Boundary conditions One of the main bids of the Boundary Conditions is to underline how the entire system can be launched. At first, only the database and server mechanism should work because this is the first thing to do from the user. And if the user can click on the login button, the application should run. If the application works before user input, the percentages will not be determined.
 # 4.Subsystem services
 # Glossary
 * Java : Programming Language
