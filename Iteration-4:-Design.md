@@ -31,6 +31,8 @@ Our application is useful for environment and social media addicts. The desired 
 ![WhatsApp Image 2019-04-23 at 21 20 58](https://user-images.githubusercontent.com/33146580/56606279-847ef980-660e-11e9-9628-b1e9c0a304d4.jpeg)
 
 ## Hardware/software mapping
+
+To implement the main design of our project, we use Java as the programming language. We use the Android Studio Platform to improve our project. The user will use Social Green on a mobile device.
 ## Persistent data management
 ## Access control and security
 ## Global software control
