@@ -19,9 +19,10 @@
 In short, we aim to minimize the use of people in this project and to familiarize the user with this virtual tree growing in the background. Thanks to our program, we will prevent users from receiving radiation and if we can expand our project, we will also benefit nature.
 
 # 2.Current software architecture
- ## Event-Driven Architecture 
+ ## Multiple Layer Architecture
+For example, the user does not contact the direct database. There is an occasional application server and operations take place on it. Allows the user to communicate with the server when the database is in need. Advantageously, it provides more comfortable maintenance than two-layer, it supports the number of users without any problems. The disadvantage is that development and testing are more complex, with slower performance than two-layer because of the interlayer.
 
-Event-oriented architecture (EDA) is a software architecture that encourages the production, detection, and response to and response to significant changes in a system's state (known as events). This is accomplished through the design and implementation of applications and systems that transmit events between partially connected software components and services.In the programming technique that uses this architecture, the functions that listen to the events are written. When the expected event number is detected, the sub-function for that event is called. Execution of a function against the expected event is called event capture or capture only. No action is taken if an unexpected event code arrives.
+
 
 # 3.Proposed software architecture
 ## Overview
