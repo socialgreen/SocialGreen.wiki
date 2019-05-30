@@ -87,7 +87,6 @@ We are developing an app for android. The IDE we will use is Visual Studio Code 
 * Css
 * Bootstrap
 # Database 
-* SQLite
 * MySQL PhpMyAdmin 
 
 
