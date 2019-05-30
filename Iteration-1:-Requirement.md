@@ -80,10 +80,10 @@ We are developing an app for android. The IDE we will use is Visual Studio Code 
 
 # Backend 
 * Javascript and Jsx 
-* C# 
+* PHP
 # Front-end
 * React
-* Visual Studio 2015
+* JetBrainsPhpStorms
 # Database 
 * SQLite
 * MySQL Server
