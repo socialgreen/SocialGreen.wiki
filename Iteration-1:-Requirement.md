@@ -79,10 +79,12 @@ Sign-up (Before logging in)
 We are developing an app for android. The IDE we will use is Visual Studio Code an the tool is NPM. 
 
 # Backend 
-* PHP,Javascript
+* PHP
+* Javascript
 * JetBrainsPhpStorms
 # Front-end
-* HTML,CSS
+* Html
+* Css
 * Bootstrap
 # Database 
 * SQLite
